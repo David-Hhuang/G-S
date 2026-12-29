@@ -1,4 +1,6 @@
-# Project Timeline
+# Learning Timeline
+
+Eight small Go, Swift, and Unix projects focused on hands-on learning.
 
 | # | Done | Project | Due | Teaches | Unix Commands |
 | - | :--: | ------- | --- | ------- | ------------- |
@@ -10,3 +12,14 @@
 | 6 | [ ] | Reading List app | Feb 12 | SwiftUI | `plutil`, `mdls`, `open` |
 | 7 | [ ] | `Runner`, an app that runs `sums` | Feb 19 | Go–Swift bridge | `pgrep`, `kill -INT` |
 | 8 | [ ] | Ship `Runner` | Feb 24 | Signing, release | `codesign`, `spctl` |
+
+## Weekly Rhythm
+
+- **Projects 1–7:** Study Monday–Tuesday, build Wednesday–Friday.
+- **Project 8:** Monday–Wednesday.
+
+## Learning Guidelines
+
+- Practice the paired Unix commands alongside each project.
+- Focus on fundamentals: tests, error handling, clean design, and readable style.
+- Use coding tools for hints and review rather than writing the solution for you.
