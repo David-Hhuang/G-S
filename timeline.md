@@ -20,6 +20,7 @@ Eight small Go, Swift, and Unix projects focused on hands-on learning.
 
 ## Learning Guidelines
 
+- **Pre-session prospectus:** Start each new language or topic with a brief syntax overview (mapped from C) before jumping into code, since Go and Swift syntax are new.
 - Practice the paired Unix commands alongside each project.
 - Focus on fundamentals: tests, error handling, clean design, and readable style.
 - Use coding tools for hints and review rather than writing the solution for you.
