@@ -16,7 +16,7 @@ func main(){
 
 	// if an error was returned, print to console 
 	// & exit the prorgram
-	message, err := greetings.Hello("")
+	message, err := greetings.Hello("VAMIS-V0") //AMVI- visually augmented-machine intelligence software
 	if err != nil {
 		log.Fatal(err)
 	}

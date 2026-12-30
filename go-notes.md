@@ -27,6 +27,7 @@
 - **`:=`:** Short variable declaration inside functions—declares, initializes, and infers type (`x := "hi"`).
 - **Factored `import (...)`:** Group packages in `(...)` at the top after `package`; cannot be nested.
 - **Delimiters:** `()` groups declarations (`import (...)`); `{}` = blocks, structs, literals; `[]` = arrays, slices, indexing, generics.
+- **Slices (`[]T`):** Omit the size inside `[]` (e.g., `[]string{"a", "b"}`) to declare a dynamically resizable slice backed by an underlying array (unlike fixed `[N]T` arrays).
 - **`fmt`:** Go's `<stdio.h>` (`Println`, `Printf`, `Sprintf` → `string`, `Fprintf`, `Errorf`; `%v` formats any value).
 
 ## Gotchas
